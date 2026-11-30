@@ -1,17 +1,3 @@
-- repo: homebrew
-  srcname: termsvg
-  visiblename: termsvg
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Record, share and export your terminal as a animated SVG image
-- repo: homebrew
-  srcname: termsvg
-  visiblename: termsvg
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Record, share and export your terminal as a animated SVG image
 - repo: nix_stable_24_11
   srcname: termsvg
   visiblename: termsvg
@@ -45,6 +31,32 @@
     - pbsds@hotmail.com
   licenses:
     - GPL-3.0-only
+- repo: aur
+  srcname: termsvg-bin
+  binname: termsvg-bin
+  visiblename: termsvg-bin
+  version: 0.13.0
+  origversion: 0.13.0-1
+  status: newest
+  summary: Record, share and export your terminal as an animated SVG
+  maintainers:
+    - ahp@aur
+  licenses:
+    - GPL-3.0-only
+- repo: homebrew
+  srcname: termsvg
+  visiblename: termsvg
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Record, share and export your terminal as a animated SVG image
+- repo: homebrew
+  srcname: termsvg
+  visiblename: termsvg
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Record, share and export your terminal as a animated SVG image
 - repo: nix_stable_26_05
   srcname: termsvg
   visiblename: termsvg
@@ -59,9 +71,9 @@
 - repo: nix_unstable
   srcname: termsvg
   visiblename: termsvg
-  version: 0.11.0
+  version: 0.13.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Record, share and export your terminal as a animated SVG image
   maintainers:
     - pbsds@hotmail.com
