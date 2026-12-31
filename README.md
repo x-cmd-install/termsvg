@@ -47,12 +47,12 @@ Total: **23,114** lines of code across **147** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 2 | 20 | 0 | 0 | 0 | 24 |
-| 90d | 2026-10-01 | 2 | 20 | 0 | 0 | 0 | 24 |
-| last180d | 2026-07-03 | 3 | 21 | 0 | 1 | 0 | 26 |
-| 360d | 2026-01-04 | 3 | 22 | 0 | 3 | 0 | 60 |
-| last720d | 2025-01-09 | 6 | 27 | 0 | 6 | 0 | 67 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 2 | 20 | 0 | 0 | 0 | 24 |
+| 90d | 2026-10-02 | 2 | 20 | 0 | 0 | 0 | 24 |
+| last180d | 2026-07-04 | 3 | 21 | 0 | 1 | 0 | 26 |
+| 360d | 2026-01-05 | 3 | 22 | 0 | 3 | 0 | 60 |
+| last720d | 2025-01-10 | 6 | 27 | 0 | 6 | 0 | 67 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for termsvg lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:20:07Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:21:01Z._
