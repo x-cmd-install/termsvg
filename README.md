@@ -41,18 +41,18 @@ Total: **23,114** lines of code across **147** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 29 · **Open PRs**: 0 · **Closed issues**: 13 · **Open issues**: 0 · **Commits**: 164
+- **Releases**: 18 · **Merged PRs**: 29 · **Open PRs**: 1 · **Closed issues**: 13 · **Open issues**: 0 · **Commits**: 164
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 2 | 20 | 0 | 0 | 0 | 24 |
-| 90d | 2026-10-02 | 2 | 20 | 0 | 0 | 0 | 24 |
-| last180d | 2026-07-04 | 3 | 21 | 0 | 1 | 0 | 26 |
-| 360d | 2026-01-05 | 3 | 22 | 0 | 3 | 0 | 60 |
-| last720d | 2025-01-10 | 6 | 27 | 0 | 6 | 0 | 67 |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 2 | 20 | 1 | 0 | 0 | 24 |
+| 90d | 2026-10-03 | 2 | 20 | 1 | 0 | 0 | 24 |
+| last180d | 2026-07-05 | 3 | 21 | 1 | 1 | 0 | 26 |
+| 360d | 2026-01-06 | 3 | 22 | 1 | 3 | 0 | 60 |
+| last720d | 2025-01-11 | 6 | 27 | 1 | 6 | 0 | 67 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for termsvg lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:21:01Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:59:24Z._
